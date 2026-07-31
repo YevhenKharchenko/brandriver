@@ -1,0 +1,109 @@
+.gameplay-section {
+  background: #e8d5a3;
+
+  @include media(desktop) {
+  }
+}
+
+.gameplay-bg-wrapper {
+  padding-top: 48px;
+  padding-bottom: 48px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    padding-top: 96px;
+    padding-bottom: 96px;
+    max-width: 1440px;
+  }
+}
+
+.gameplay-container {
+  @include media(desktop) {
+  }
+}
+
+.gameplay-content-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.gameplay-text-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.gameplay-title {
+  @include media(desktop) {
+  }
+}
+
+.gameplay-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 24px;
+  }
+}
+
+.gameplay-list-item {
+  background: rgba(92, 26, 0, 0.8);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+
+  @include media(desktop) {
+    max-width: 342px;
+  }
+}
+
+.gameplay-icon-wrapper {
+  background: #4a7c59;
+  border-radius: 9999px;
+  min-width: 48px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+
+  @include media(desktop) {
+  }
+}
+
+.gameplay-icon {
+  @include media(desktop) {
+  }
+}
+
+.gameplay-item-title {
+  font-family: 'Playfair Display', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1;
+  color: #fff4dd;
+  margin-bottom: 16px;
+
+  @include media(desktop) {
+  }
+}
+
+.gameplay-item-text {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff4dd;
+
+  @include media(desktop) {
+  }
+}
