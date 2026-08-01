@@ -12,31 +12,37 @@
   right: 0;
   transform: none;
   z-index: 5;
+  background-image: url(../img/context/context-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: cover;
 }
 
 .context-container {
-  padding: 0 8px;
+  padding: 0 60px;
 }
 
 .context-nav {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;
+  align-items: start;
 }
 
 .context-nav-list {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 32px;
+  align-items: start;
+  gap: 22px;
 }
 
 .context-list-link {
-  font-family: 'DM Sans', sans-serif;
-  font-weight: 600;
-  font-size: 15px;
-  color: #2b1f0e;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #1e1208;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -45,6 +51,7 @@
     border-color 0.3s ease-in-out;
 
   &:active {
+    font-weight: 800;
   }
 }
 

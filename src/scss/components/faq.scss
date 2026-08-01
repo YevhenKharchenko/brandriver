@@ -1,20 +1,18 @@
 .faq-section {
-  background: #4a7c59;
+  background: #e4f4dc;
 
   @include media(desktop) {
   }
 }
 
 .faq-bg-wrapper {
-  padding-top: 48px;
-  padding-bottom: 48px;
+  padding-top: 40px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
 
   @include media(desktop) {
-    padding-top: 100px;
-    padding-bottom: 100px;
+    padding-top: 120px;
     max-width: 1440px;
   }
 }
@@ -24,27 +22,22 @@
   }
 }
 
-.faq-subtitle {
-  color: #fff4dd;
-
-  @include media(desktop) {
-  }
-}
-
 .faq-list {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 8px;
+  gap: 22px;
 
   @include media(desktop) {
   }
 }
 
 .faq-list-item {
-  background: #f5e6c8;
-  border-radius: 16px;
+  box-shadow: 5px 6px 0 0 #1e1208;
+  background: #fff;
+  border: 3px solid #1e1208;
+  border-radius: 20px;
   padding: 24px;
   display: flex;
   flex-direction: column;
@@ -52,7 +45,7 @@
   width: 100%;
 
   @include media(desktop) {
-    max-width: 612px;
+    max-width: 880px;
   }
 }
 
@@ -90,14 +83,15 @@
 
 .faq-icon {
   min-width: 20px;
+  stroke: none;
 }
 
 .faq-btn-text {
-  font-family: 'Playfair Display', sans-serif;
-  font-weight: 700;
-  font-size: 20px;
-  line-height: 1.3;
-  color: #2b1f0e;
+  font-family: 'Fredoka One', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.44444;
+  color: #1e1208;
   text-align: left;
 
   @include media(desktop) {
@@ -105,11 +99,12 @@
 }
 
 .faq-bottom-text {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Nunito', sans-serif;
   font-weight: 400;
-  font-size: 14px;
-  line-height: 1.6;
-  color: #2b1f0e;
+  font-size: 16px;
+  line-height: 1.625;
+  color: #8b5e3c;
+  max-width: 242px;
 
   @include media(desktop) {
   }
@@ -126,7 +121,7 @@
 }
 
 .faq-list-item.faq-open .faq-item-answer-wrapper {
-  margin-top: 16px;
+  margin-top: 12px;
   max-height: 500px;
   opacity: 1;
 

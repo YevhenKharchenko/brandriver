@@ -1,23 +1,23 @@
 .hero-section {
-  background: #e8d5a3;
+  background: linear-gradient(180deg, #87e0ff 0%, #4ab8e8 100%);
 
   @include media(desktop) {
   }
 }
 
 .hero-bg-wrapper {
-  padding-top: 329px;
-  padding-bottom: 327px;
+  padding-top: 169px;
+  padding-bottom: 193px;
   margin-left: auto;
   margin-right: auto;
   background-image: url(../img/hero/hero-bg-mob.jpg);
   background-repeat: no-repeat;
-  background-position: top center;
+  background-position: bottom center;
   background-size: auto;
 
   @include media(desktop) {
-    padding-top: 299px;
-    padding-bottom: 382px;
+    padding-top: 171px;
+    padding-bottom: 167px;
     background-image: url(../img/hero/hero-bg-desk.jpg);
     background-size: cover;
   }
@@ -35,43 +35,77 @@
 
 .hero-text-wrapper {
   @include media(desktop) {
-    max-width: max-content;
   }
 }
 
-.hero-title {
-  margin-left: 0;
-  margin-bottom: 32px;
+.hero-img {
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 22px;
 
   @include media(desktop) {
   }
 }
 
 .hero-main-title {
-  font-family: 'Playfair Display', sans-serif;
-  font-weight: 900;
-  font-size: 48px;
-  line-height: 1.1;
-  color: #2b1f0e;
-  margin-bottom: 16px;
+  font-family: 'Fredoka One', sans-serif;
+  font-weight: 400;
+  font-size: 72px;
+  line-height: 1.11111;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 32px;
 
   @include media(desktop) {
-    font-size: 64px;
+    font-size: 112px;
+    line-height: 1;
   }
 }
 
-.hero-span {
-  color: #4a7c59;
+.hero-subtitle {
+  font-family: 'Fredoka One', sans-serif;
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 1.21053;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 12px;
+
+  @include media(desktop) {
+  }
 }
 
 .hero-text {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Nunito', sans-serif;
   font-weight: 400;
-  font-size: 18px;
-  line-height: 1.6;
-  color: #fff4dd;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 42px;
 
   @include media(desktop) {
-    max-width: 617px;
+  }
+}
+
+.hero-btn {
+  box-shadow: 4px 5px 0 0 #1e1208;
+  background: #f5c842;
+  border: 3px solid #1e1208;
+  border-radius: 9999px;
+  padding: 14px 36px;
+  font-family: 'Fredoka One', sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  text-align: center;
+  color: #1e1208;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: max-content;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
   }
 }
